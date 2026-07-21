@@ -5,15 +5,17 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b7f9701f-9ade-44ab-bdb7-f811ca96b4f2" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/BPho Computational project.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Task1:randomWalk.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Task2:BrownianMotion.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Task3:PlanckSpectrum.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task2_BrownianMotion.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task3_PlanckSpectrum.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task4-PhotoelectricEffect/graphs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task6_ElectronDiffraction.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/BPho Computational project.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/BPho Computational project.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Task1-randomWalk.py" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_randomWalk.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Task2-BrownianMotion.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Task3-PlanckSpectrum.py" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,6 +32,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;shinglim&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/shinglim/BPho.git&quot;,
+    &quot;accountId&quot;: &quot;cd7eff5e-4a36-4ba6-a380-a67f5ff85430&quot;
+  }
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
 }</component>
@@ -38,21 +52,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.Task2:BrownianMotion.executor": "Run",
-    "Python.Task3:PlanckSpectrum.executor": "Run",
-    "Python.main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.Task1-randomWalk.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Task1_randomWalk.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Task2-BrownianMotion.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Task2:BrownianMotion.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Task2_BrownianMotion.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Task3-PlanckSpectrum.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Task3:PlanckSpectrum.executor&quot;: &quot;Run&quot;,
+    &quot;Python.graphs.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-ce6832f46686-7b97d883f26b-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.25557.178" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-PY-261.26222.68" />
+        <option value="bundled-python-sdk-50341a9f1f9c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.26222.68" />
       </set>
     </attachedChunks>
   </component>
@@ -63,7 +88,19 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1778921844903</updated>
+      <workItem from="1784392728835" duration="5899000" />
+      <workItem from="1784539681146" duration="15000" />
+      <workItem from="1784626868626" duration="2780000" />
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/BPho$Task2_BrownianMotion.coverage" NAME="Task2_BrownianMotion Coverage Results" MODIFIED="1784397649690" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/BPho$Task3_PlanckSpectrum.coverage" NAME="Task3-PlanckSpectrum Coverage Results" MODIFIED="1784393916123" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/BPho$Task1_randomWalk.coverage" NAME="Task1_randomWalk Coverage Results" MODIFIED="1784397485847" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/BPho$graphs.coverage" NAME="graphs Coverage Results" MODIFIED="1784394251326" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Task4-PhotoelectricEffect" />
   </component>
 </project>
