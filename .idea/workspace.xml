@@ -4,18 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b7f9701f-9ade-44ab-bdb7-f811ca96b4f2" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Task2_BrownianMotion.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Task3_PlanckSpectrum.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Task4-PhotoelectricEffect/graphs.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Task5.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Task6_ElectronDiffraction.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/BPho Computational project.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/BPho Computational project.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="b7f9701f-9ade-44ab-bdb7-f811ca96b4f2" name="Changes" comment="adding new tasks">
+      <change afterPath="$PROJECT_DIR$/Task10_HydrogenicOrbitals.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task7_ParticleInaBox.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task8.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task9_ComptonScattering.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task1-randomWalk.py" beforeDir="false" afterPath="$PROJECT_DIR$/Task1_randomWalk.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task2-BrownianMotion.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task3-PlanckSpectrum.py" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -52,27 +46,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.Task1-randomWalk.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Task1_randomWalk.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Task2-BrownianMotion.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Task2:BrownianMotion.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Task2_BrownianMotion.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Task3-PlanckSpectrum.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Task3:PlanckSpectrum.executor&quot;: &quot;Run&quot;,
-    &quot;Python.graphs.executor&quot;: &quot;Run&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.Doctests in Task8.executor": "Run",
+    "Python.Task1-randomWalk.executor": "Run",
+    "Python.Task10_HydrogenicOrbitals.executor": "Run",
+    "Python.Task1_randomWalk.executor": "Run",
+    "Python.Task2-BrownianMotion.executor": "Run",
+    "Python.Task2:BrownianMotion.executor": "Run",
+    "Python.Task2_BrownianMotion.executor": "Run",
+    "Python.Task3-PlanckSpectrum.executor": "Run",
+    "Python.Task3:PlanckSpectrum.executor": "Run",
+    "Python.Task7_ParticleInaBox.executor": "Run",
+    "Python.Task8.executor": "Run",
+    "Python.Task9_ComptonScattering.executor": "Run",
+    "Python.graphs.executor": "Run",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -90,17 +89,36 @@
       <updated>1778921844903</updated>
       <workItem from="1784392728835" duration="5899000" />
       <workItem from="1784539681146" duration="15000" />
-      <workItem from="1784626868626" duration="2780000" />
+      <workItem from="1784626868626" duration="4035000" />
+      <workItem from="1784712553232" duration="5132000" />
     </task>
+    <task id="LOCAL-00001" summary="adding new tasks">
+      <option name="closed" value="true" />
+      <created>1784630747860</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1784630747860</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="adding new tasks" />
+    <option name="LAST_COMMIT_MESSAGE" value="adding new tasks" />
+  </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/BPho$Task9_ComptonScattering.coverage" NAME="Task9_ComptonScattering Coverage Results" MODIFIED="1784716427661" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/BPho$Task2_BrownianMotion.coverage" NAME="Task2_BrownianMotion Coverage Results" MODIFIED="1784397649690" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/BPho$Task8.coverage" NAME="Task8 Coverage Results" MODIFIED="1784714780098" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/BPho$Task3_PlanckSpectrum.coverage" NAME="Task3-PlanckSpectrum Coverage Results" MODIFIED="1784393916123" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/BPho$Task10_HydrogenicOrbitals.coverage" NAME="Task10_HydrogenicOrbitals Coverage Results" MODIFIED="1784717782975" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/BPho$Doctests_in_Task8.coverage" NAME="Doctests in Task8 Coverage Results" MODIFIED="1784714754492" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/BPho$Task1_randomWalk.coverage" NAME="Task1_randomWalk Coverage Results" MODIFIED="1784397485847" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/BPho$graphs.coverage" NAME="graphs Coverage Results" MODIFIED="1784394251326" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Task4-PhotoelectricEffect" />
+    <SUITE FILE_PATH="coverage/BPho$Task7_ParticleInaBox.coverage" NAME="Task7_ParticleInaBox Coverage Results" MODIFIED="1784713405224" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
