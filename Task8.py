@@ -2,10 +2,6 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.widgets import Slider
 
-
-# ---------------------------------------------------------------------
-# 1. Physics: the two mismatch-probability models
-# ---------------------------------------------------------------------
 def quantum_mismatch(theta_rad):
     """Quantum mechanical mismatch probability for angle difference theta (radians)."""
     return np.sin(theta_rad) ** 2
@@ -16,11 +12,7 @@ def classical_mismatch(theta_rad):
     Defined on theta in [0, pi/2]; clipped outside that range."""
     theta_rad = np.clip(theta_rad, 0, np.pi / 2)
     return (2 / np.pi) * theta_rad
-
-
-# ---------------------------------------------------------------------
-# 2. Static comparison plot
-# ---------------------------------------------------------------------
+    
 def plot_comparison():
     theta_deg = np.linspace(0, 90, 400)
     theta_rad = np.deg2rad(theta_deg)
@@ -42,10 +34,6 @@ def plot_comparison():
     fig.tight_layout()
     return fig
 
-
-# ---------------------------------------------------------------------
-# 3. Interactive calculator (slider)
-# ---------------------------------------------------------------------
 def interactive_calculator():
     theta_deg = np.linspace(0, 90, 400)
     theta_rad = np.deg2rad(theta_deg)
