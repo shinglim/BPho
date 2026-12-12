@@ -63,10 +63,6 @@ def plot_2d_slice(n, l, m, Z, grid_n=400):
     fig.tight_layout()
     return fig
 
-
-# ----------------------------------------------------------------------
-# 3D isosurface of |psi|^2
-# ----------------------------------------------------------------------
 def plot_3d_isosurface(n, l, m, Z, grid_n=120,
                        iso_frac=0.15):
 
